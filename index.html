@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <!-- Permite acentos e caracteres especiais -->
+  <meta charset="UTF-8">
+  <!-- Faz a página se adaptar a celulares -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz Valorant</title>
+  <!-- Liga o arquivo de estilos -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <h1>Quiz Valorant</h1>
+
+    <!-- TELA INICIAL -->
+    <section id="tela-inicio">
+      <p>Teste seus conhecimentos sobre Valorant. São 10 perguntas!</p>
+      <button id="btn-iniciar">Começar</button>
+    </section>
+
+    <!-- TELA DO QUIZ -->
+    <section id="tela-quiz" class="escondido">
+      <div class="topo">
+        <span id="contador">Pergunta 1 de 10</span>
+        <span id="pontos">Pontos: 0</span>
+      </div>
+      <h2 id="pergunta"></h2>
+      <!-- O JavaScript vai criar os botões das alternativas aqui dentro -->
+      <div id="alternativas"></div>
+      <button id="btn-proxima" class="escondido">Próxima</button>
+    </section>
+
+    <!-- TELA DO RESULTADO -->
+    <section id="tela-resultado" class="escondido">
+      <h2>Resultado final</h2>
+      <p id="texto-resultado"></p>
+      <button id="btn-reiniciar">Jogar novamente</button>
+    </section>
+  </main>
+
+  <!-- Liga o arquivo de JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
