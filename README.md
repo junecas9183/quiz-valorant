@@ -11,5 +11,8 @@ Baixe os arquivos e abra o `index.html` no navegador.
 ## Link
 https://junecas9183.github.io/quiz-valorant/
 
-## Autor
-Seu nome
+## Auto
+José edeilson da silva juniot
+
+## Matricula 
+01805046
